@@ -1,10 +1,8 @@
 Tip suggestions
 
-* 
-* Turn up the logging: use the oxAuth JSON property loggingLevel and wait 2-5 min for a automatic property file reload.
-
+need mo'
 Used tips
-
+* Turn up the logging: use the oxAuth JSON property loggingLevel and wait 2-5 min for a automatic property file reload.
 * Need oxAuth API docs: check the swagger: https://gluu.co/swagger-oxauth
 * oxAuth is built on the Weld Framework. For more info, check out: https://weld.cdi-spec.org/
 * The name of a script corresponds to the acr in OpenID Connect. An OpenID Connect client request a specific authentication script by specifying the acr_values parameter in the authentication request.
